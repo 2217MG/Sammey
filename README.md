@@ -1,7 +1,6 @@
-- 👋 Hi, I’m @2217MG
+- 👋 Hi, I’m MG
 - 👀 I’m interested in ppl teaching me basics
 - 🌱 I’m currently learning nothing 🙁
-- 💞️ I’m looking to collaborate on discord j4j 😀😄😁
 - 📫 How to reach me - idk chat me ig
 
 <!---
